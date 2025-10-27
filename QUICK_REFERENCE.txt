@@ -1,0 +1,128 @@
+╔══════════════════════════════════════════════════════════════════╗
+║                    RUNPOD QUICK REFERENCE                        ║
+║                  Save Money & Resume Work Fast                   ║
+╚══════════════════════════════════════════════════════════════════╝
+
+📌 MOST IMPORTANT: STOP vs TERMINATE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  STOP (⏸️)                          TERMINATE (🗑️)
+  ├─ Pauses pod                     ├─ Deletes pod completely
+  ├─ Keeps all files                ├─ May lose files
+  ├─ Keeps installations            ├─ Must reinstall everything
+  ├─ Resume in 2 minutes            ├─ Restart from scratch
+  ├─ Cost: ~$5-15/month storage     ├─ Cost: $0 (but more work)
+  └─ ✅ DO THIS!                     └─ ⚠️ Only if done forever
+
+
+💰 COST BREAKDOWN
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Running (H200):    $3-5/hour  = $72-120/day   😱
+  Stopped:           $0.15/GB   = ~$0.50/day    😊
+  
+  SAVINGS: Stop when not using = $70+/day! 💰
+
+
+🚀 HOW TO STOP & RESUME
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  🌙 END OF DAY:
+  1. Go to runpod.io/console/pods
+  2. Click "Stop" button (⏸️)
+  3. Confirm stop
+  ✅ Done! Saving $3-5/hour
+
+  🌅 NEXT DAY:
+  1. Go to runpod.io/console/pods  
+  2. Click "Start" button (▶️)
+  3. Wait ~2 minutes for pod to start
+  4. SSH in and continue:
+     cd /root/verl
+     python -c "import verl; print('Ready!')"
+  ✅ No reinstallation needed!
+
+
+💾 YOUR WORK IS BACKED UP
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Primary:   /root/verl/  (648 MB)
+  Backup:    /workspace/verl_project_backup_20251027_180934/
+  
+  Contains:
+    ✅ VERL code & modifications
+    ✅ Training scripts (quickstart_ppo_demo.sh)
+    ✅ Training logs (verl_demo_training.log)  
+    ✅ Analysis report (training_analysis_report.md)
+    ✅ All Python packages info
+
+
+📋 DAILY WORKFLOW
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Morning:
+  └─ Start pod → SSH in → cd /root/verl → Continue work
+  
+  Working:
+  └─ Train models, run experiments, develop code
+  
+  Evening:
+  └─ Save changes → Stop pod → Save money
+  
+  (Repeat daily - installations persist!)
+
+
+🔧 USEFUL COMMANDS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  # Verify installation still works
+  python -c "import verl; print('✅ VERL ready!')"
+  
+  # Check GPU
+  nvidia-smi
+  
+  # Check disk usage
+  df -h
+  
+  # Run training
+  cd /root/verl && bash quickstart_ppo_demo.sh
+  
+  # Backup work manually
+  bash /root/verl/save_work.sh
+
+
+⚠️  CRITICAL REMINDERS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  1. ALWAYS click "Stop" not "Terminate" 
+  2. Your work survives when you STOP
+  3. Backup is in /workspace/ (check it exists)
+  4. Storage costs are MINIMAL (~$5-15/month)
+  5. GPU costs are HIGH ($3-5/hour)
+  6. Stop pod whenever not actively using it
+
+
+📚 FULL GUIDE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Read: /root/verl/RUNPOD_MANAGEMENT_GUIDE.md
+  For detailed instructions, troubleshooting, and best practices
+
+
+✅ READY TO STOP YOUR POD? 
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  ✓ Backup created: Yes (/workspace/verl_project_backup_*)
+  ✓ Files saved: Yes (648 MB backed up)
+  ✓ Guide created: Yes (RUNPOD_MANAGEMENT_GUIDE.md)
+  ✓ Can resume tomorrow: Yes (2 minutes to start)
+  
+  👉 Go to RunPod Dashboard and click "Stop"!
+  👉 Save $72-120 per day when not using!
+
+
+═══════════════════════════════════════════════════════════════════
+Last Updated: 2025-10-27
+Your Pod: H200 GPU on RunPod
+═══════════════════════════════════════════════════════════════════
+
